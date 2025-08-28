@@ -27,7 +27,7 @@ const Home = () => {
         setMessage("No recipes found. Try another search.");
       } else {
         setRecipes(results);
-        // setQuery(""); // clear input
+        setQuery(""); // clear input
       }
     } catch (err) {
       setMessage(err,"Something went wrong. Please try again.");
